@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model = joblib.load("/content/fraud_detection_model.pkl")
+model = joblib.load("fraud_detection_model.pkl")
 
 st.title("Credit Card Fraud Detection")
 st.write("Check whether a transaction is genuine or fraudulent.")
